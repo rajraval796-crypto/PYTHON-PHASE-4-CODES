@@ -19,7 +19,7 @@ with p2:
 
 with p3:
     st.title("FSD")
-    m3=st.number_input("ENTER MARKS FOR FSD:",  1,100)
+    m3=st.number_input("ENTER MARKS FOR FSD:",1,100)
     if st.button("CLICK TO VIEW MARKS FSD:"):
         with st.expander("CLICK ME"):
             st.write(f"FSD MARKS ARE:{m}")
